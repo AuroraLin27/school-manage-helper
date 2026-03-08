@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lin.mapper.HomeworkMapper">
+    <insert id="insertHomework">
+        insert into homework (studentId,homeworkId,completionStatus,commitTime,subject) values (#{studentId},#{homeworkId},#{completionStatus},#{commitTime},#{subject})
+    </insert>
+
+
+    <update id="updateHomework">
+        update homework set completionStatus=#{completionStatus},commitTime=#{commitTime},subject=#{subject} where studentId=#{studentId} and homeworkId=#{homeworkId}
+    </update>
+    <delete id="deleteHomeworkById">
+        delete from homework where studentId=#{studentId} and HomeworkId=#{homeworkId}
+    </delete>
+    <select id="listHomework" resultType="com.lin.entity.Homework">
+       select h.*,s.studentName as studentName
+        from homework h
+        join student s on h.studentId=s.studentId
+    </select>
+
+</mapper>
+

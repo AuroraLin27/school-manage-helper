@@ -1,0 +1,19 @@
+# --- Frontend (React) ---
+project_vue/node_modules/
+project_vue/build/
+project_vue/.env.local
+project_vue/.eslintcache
+
+# --- Backend (Spring Boot / Java) ---
+springBootDemo/target/
+springBootDemo/*.lock
+springBootDemo/.mvn/
+springBootDemo/.metadata/
+springBootDemo/bin/
+
+# --- IDE & System ---
+.DS_Store
+.vscode/
+.idea/
+*.iml
+*.swp

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lin.mapper.AttendanceMapper">
+  <!--  <insert id="insertAttendance">
+        insert into attendance (attendanceId,date,status) values (#{attendanceId},#{date},#{status})
+        insert into attend (attendanceId,studentId) values (#{attendanceId},#{studentId})
+    </insert>
+    <update id="updateAttendance">
+        update attendance set date=#{date}, status=#{status} where attendanceId=#{attendanceId}
+        update attend set studentId=#{studentId} where attendanceId=#{attendanceId}
+    </update>
+    <delete id="deleteAttendanceById">
+        delete from attendance where attendanceId=#{attendanceId}
+        delete from attend where attendanceId=#{attendanceId}
+    </delete>
+    <select id="listAttendance" resultType="com.lin.entity.Attendance">
+        select a2.*,s.studentId,s.studentName
+        from attend a1
+                 join attendance a2 on a2.attendanceId=a1.attendanceId
+                 join student s on s.studentId=a1.studentId
+    </select>-->
+</mapper>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lin.mapper.UserMapper">
+    <insert id="insert">
+        insert into t_users(id,name,password,sex,birthday,registTime)
+        values(#{id},#{name},#{password},#{sex},#{birthday},#{registTime})
+    </insert>
+    <update id="update">
+        update t_users set name = #{name},password = #{password},sex = #{sex},birthday = #{birthday},registTime = #{registTime} where id = #{id}
+    </update>
+    <delete id="delete">
+        delete from t_users where id = #{id}
+    </delete>
+    <select id="selectAll" resultType="com.lin.entity.User">
+        select * from t_users
+    </select>
+</mapper>

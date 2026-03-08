@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lin.mapper.ParentMapper">
+    <insert id="insert">
+        insert into parent (parentId, parentName, studentId, phone, address) values (#{parentId}, #{parentName}, #{studentId}, #{phone}, #{address})
+    </insert>
+    <update id="update">
+        update parent set parentName=#{parentName}, studentId=#{studentId}, phone=#{phone}, address=#{address} where parentId=#{parentId}
+    </update>
+    <delete id="delete">
+        delete from parent where parentId=#{parentId}
+    </delete>
+    <select id="selectAll" resultType="com.lin.entity.Parent">
+        select * from parent
+    </select>
+    <select id="findAll" resultType="java.awt.List"></select>
+</mapper>
